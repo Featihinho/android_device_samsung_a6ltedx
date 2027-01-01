@@ -1,1 +1,1 @@
-<div align="center"><img src="./.github/m3/hero.svg" width="100%" align="top" alt="Galaxy A6 (2018)" /><img src="./.github/m3/specs.svg" width="100%" align="top" alt="Device Specifications" /><a href="https://github.com/Featihinho/lineage-18.1-a6ltedx"><img src="./.github/m3/row-rom.svg" width="100%" align="top" alt="LineageOS 18.1 Build Guide &amp; Releases" /></a></div>
+<div align="center"><img src="./.github/m3/hero.svg" width="100%" align="top" alt="Galaxy A6 (2018)" /><img src="./.github/m3/specs.svg" width="100%" align="top" alt="Device Specifications" /></div>
